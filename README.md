@@ -1,17 +1,23 @@
 # 🤖 AI Research Agent
 
-An AI-powered research assistant that helps users search the web, generate research reports, and analyze uploaded documents using Artificial Intelligence.
+An AI-powered research assistant that helps users search the web, generate detailed research reports, and analyze uploaded documents using Artificial Intelligence.
+
+## 🌐 Live Demo
+
+🚀 **[Click Here to Visit AI Research Agent](https://backend-gnanya-siri.vercel.app)**
 
 ## 🚀 Features
 
 - **AI Research:** Generate detailed research reports based on user queries.
 - **Web Search:** Search the internet using Tavily.
 - **AI Analysis:** Analyze search results using Large Language Models.
+- **AI Chatbot:** Ask questions and receive AI-powered responses.
 - **Document Upload:** Upload PDF, DOCX, and TXT files.
 - **File Magician:** Summarize documents, extract key points, analyze content, and ask questions about uploaded files.
-- **Dashboard:** Access different application features from a centralized dashboard.
-- **Research History:** Keep track of previous research activities.
-- **User Interface:** React-based dashboard with login and profile interface.
+- **Modern Dashboard:** Professional dark-themed UI with purple and blue gradients.
+- **Research History:** Track previous research activities.
+- **Prompt Management:** Save and manage frequently used prompts.
+- **User Interface:** React-based application with login and profile interface.
 
 ## 🛠️ Technologies Used
 
@@ -19,6 +25,8 @@ An AI-powered research assistant that helps users search the web, generate resea
 |---|---|
 | React.js | Frontend development |
 | Vite | Frontend development server |
+| JavaScript | Frontend programming |
+| CSS3 | UI styling |
 | Python | Backend programming |
 | FastAPI | Backend REST APIs |
 | LangGraph | AI workflow orchestration |
@@ -32,7 +40,6 @@ An AI-powered research assistant that helps users search the web, generate resea
 
 ```text
 AI-Research-Agent/
-│
 ├── frontend/
 │   ├── src/
 │   │   ├── App.jsx
@@ -41,13 +48,11 @@ AI-Research-Agent/
 │   │   └── main.jsx
 │   ├── package.json
 │   └── index.html
-│
 ├── backend/
 │   ├── main.py
 │   ├── agent.py
 │   ├── document_service.py
 │   └── requirements.txt
-│
 ├── .gitignore
 └── README.md
 ```
@@ -68,7 +73,7 @@ cd backend
 python -m venv venv
 ```
 
-Activate the virtual environment on Windows:
+Activate virtual environment on Windows:
 
 ```bash
 venv\Scripts\activate
@@ -88,15 +93,15 @@ OPENROUTER_MODEL=your_openrouter_model
 TAVILY_API_KEY=your_tavily_api_key
 ```
 
-Start the backend:
+Start backend:
 
 ```bash
 uvicorn main:app --reload
 ```
 
-Backend URL: http://127.0.0.1:8000
+Backend URL: `http://127.0.0.1:8000`
 
-API Documentation: http://127.0.0.1:8000/docs
+API Documentation: `http://127.0.0.1:8000/docs`
 
 ### 3. Frontend Setup
 
@@ -108,31 +113,31 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed by Vite, usually:
+Open the local URL displayed by Vite:
 
-http://localhost:5173
+`http://localhost:5173`
 
 ## 🔗 Backend API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | `/` | Backend welcome message |
-| GET | `/health` | Check backend health |
+| GET | `/health` | Backend health check |
 | POST | `/research` | Generate AI research reports |
 | POST | `/files/upload` | Upload documents |
 | GET | `/files` | Retrieve uploaded documents |
 | DELETE | `/files/{file_id}` | Delete uploaded documents |
 | POST | `/files/{file_id}/process` | Process and analyze documents |
 
-## 🔐 Environment Variables and Security
+## 🔐 Security
 
 - Store API keys in the backend `.env` file.
 - Never upload API keys or passwords to GitHub.
-- Virtual environments, uploaded documents, and sensitive configuration files should remain excluded using `.gitignore`.
+- Keep sensitive configuration files excluded using `.gitignore`.
 
 ## 🎯 Project Objective
 
-The objective of AI Research Agent is to simplify research by combining web search, AI-powered analysis, and document processing in a single platform.
+To simplify research by combining web search, AI-powered analysis, chatbot interaction, and document processing in a single platform.
 
 ## 👩‍💻 Author
 
@@ -144,4 +149,4 @@ GitHub: [GnanyaSiri](https://github.com/GnanyaSiri)
 
 ---
 
-⭐ Thank you for visiting AI Research Agent!
+⭐ If you find this project interesting, don't forget to star the repository!
