@@ -10,5 +10,34 @@ html, body, #root {
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Inter', sans-serif;
+  background: #080b16;
+  color: #f4f5ff;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #7655d8;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c1020;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #343b59;
+  border-radius: 10px;
 }
